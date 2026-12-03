@@ -1,0 +1,51 @@
+// Données de la Section 5 (Parcours)
+export const timelineData = [
+  {
+    id: "gasa-formation",
+    date: "2024",
+    title: "Soutenance en systèmes informatiques et logiciels",
+    description: "GASA Formation",
+    link: null,
+    isCurrent: false,
+  },
+  {
+    id: "e-benin-market",
+    date: "2024–2025",
+    title: "E-Benin Market",
+    description: "Site e-commerce indexé sur Google (archive, hors ligne)",
+    link: null,
+    isCurrent: false,
+  },
+  {
+    id: "webpourartisan",
+    date: "Juin 2025",
+    title: "Webpourartisan.fr",
+    description: "Site pour prestation de service SEO pour les artisans français",
+    link: null,
+    isCurrent: false,
+  },
+  {
+    id: "benin-excellence",
+    date: "2025–2026",
+    title: "Formation en IA, machine learning et data science",
+    description: "Bénin Excellence",
+    link: null,
+    isCurrent: false,
+  },
+  {
+    id: "yalau-fleet",
+    date: "Avril 2026",
+    title: "YALAU Fleet",
+    description: "Outil de gestion pour entreprise de logistique, validé et testé par l'entreprise",
+    link: "/projets/yalau-fleet",
+    isCurrent: false,
+  },
+  {
+    id: "vigil",
+    date: "Aujourd'hui",
+    title: "Vigil",
+    description: "MVP terminé, en test sur le terrain, et recherche de stage",
+    link: "/projets/vigil",
+    isCurrent: true,
+  },
+];
