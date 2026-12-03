@@ -82,6 +82,19 @@ export default function Contact() {
                 {contactData.copyButtonLabel}
               </button>
 
+              {contactData.externalLinks.map((item) => (
+                <a
+                  key={item.id}
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={item.ariaLabel}
+                  className="btn alt"
+                >
+                  {item.label}
+                </a>
+              ))}
+
               {contactData.placeholders.map((item) => (
                 <a
                   key={item.id}

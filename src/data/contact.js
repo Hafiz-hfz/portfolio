@@ -8,9 +8,21 @@ export const contactData = {
   copyButtonLabel: "Copier l'email",
   copiedAnnouncement: "Adresse email copiée : yesh2695@gmail.com",
   copyErrorAnnouncement: "Impossible de copier automatiquement. Email : yesh2695@gmail.com",
+  externalLinks: [
+    {
+      id: "linkedin",
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/hafiz-yessoufou-82b3223b1",
+      ariaLabel: "LinkedIn de Hafiz (nouvel onglet)",
+    },
+    {
+      id: "github",
+      label: "GitHub",
+      href: "https://github.com/Hafiz-hfz",
+      ariaLabel: "GitHub de Hafiz (nouvel onglet)",
+    },
+  ],
   placeholders: [
-    { id: "linkedin", label: "LinkedIn", status: "[À COMPLÉTER]" },
-    { id: "github", label: "GitHub", status: "[À COMPLÉTER]" },
     { id: "cv", label: "Télécharger le CV", status: "[À COMPLÉTER]" },
   ],
   footerText: "© 2026 YESSOUFOU Hafiz, Cotonou, Bénin.",
