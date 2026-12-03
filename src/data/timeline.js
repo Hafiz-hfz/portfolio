@@ -3,7 +3,7 @@ export const timelineData = [
   {
     id: "gasa-formation",
     date: "2024",
-    title: "Soutenance en systèmes informatiques et logiciels",
+    title: "Licence en systèmes informatiques et logiciels",
     description: "GASA Formation",
     link: null,
     isCurrent: false,

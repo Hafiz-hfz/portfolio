@@ -4,6 +4,7 @@ import About from '../sections/About.jsx';
 import Skills from '../sections/Skills.jsx';
 import Projects from '../sections/Projects.jsx';
 import Timeline from '../sections/Timeline.jsx';
+import Contact from '../sections/Contact.jsx';
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
       <Skills />
       <Projects />
       <Timeline />
+      <Contact />
     </main>
   );
 }
